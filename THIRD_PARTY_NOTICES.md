@@ -7,8 +7,8 @@ replace the license text supplied by each upstream project.
 ## MCProtocolLib
 
 - Project: [GeyserMC/MCProtocolLib](https://github.com/GeyserMC/MCProtocolLib)
-- Artifact: `org.geysermc.mcprotocollib:protocol:26.3-4`
-- SHA-256: `aac3344ae89b14d1dca961ff462532c4b75a7da42a4c73c470535e7c17a97874`
+- Artifact: `org.geysermc.mcprotocollib:protocol:26.4.1-20261220.183522-2`
+- SHA-256: `7ee3f6125954e0ad28ef266597a584d0d8409601b53568662c97e973d50b4be5`
 - License: [MIT](https://github.com/GeyserMC/MCProtocolLib/blob/master/LICENSE.txt)
 - Use in VeloAuth: shaded and package-relocated network engine for the loopback-only embedded
   listener. Netty is not bundled or relocated; Velocity supplies the shared Netty runtime.
