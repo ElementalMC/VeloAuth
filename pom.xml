@@ -44,7 +44,7 @@
           runtime. The bundled release also supplies the current offline client for the loopback probe.
           Update only together with protocol/runtime tests and the recorded checksum.
         -->
-        <mcprotocollib.version>26.3-4</mcprotocollib.version>
+        <mcprotocollib.version>26.4-1</mcprotocollib.version>
         <mcprotocollib.resolved-version>${mcprotocollib.version}</mcprotocollib.resolved-version>
         <mcprotocollib.sha256>aac3344ae89b14d1dca961ff462532c4b75a7da42a4c73c470535e7c17a97874</mcprotocollib.sha256>
         <!-- Compile/test contract for the Netty API supplied by Velocity at runtime. -->
@@ -57,14 +57,14 @@
           candidate may be recorded by maintainers for operator-opt-in staging; its digest is
           embedded in the VeloAuth release and is never accepted from the artifact origin.
         -->
-        <viaversion.runtime.dependency-version>5.12.3</viaversion.runtime.dependency-version>
-        <viaversion.runtime.version>5.12.3</viaversion.runtime.version>
+        <viaversion.runtime.dependency-version>5.13.3</viaversion.runtime.dependency-version>
+        <viaversion.runtime.version>5.13.3-SNAPSHOP+1180</viaversion.runtime.version>
         <viaversion.runtime.url>https://repo.viaversion.com/com/viaversion/viaversion-common/5.12.3/viaversion-common-5.12.3.jar</viaversion.runtime.url>
         <viaversion.runtime.sha256>baae1443e63fb34b8b64ecd3c74277d5fda8ffd98562c16045237c63b6bdc3ef</viaversion.runtime.sha256>
         <viaversion.reviewed.version>${viaversion.runtime.version}</viaversion.reviewed.version>
         <viaversion.reviewed.url>${viaversion.runtime.url}</viaversion.reviewed.url>
         <viaversion.reviewed.sha256>${viaversion.runtime.sha256}</viaversion.reviewed.sha256>
-        <embedded.build.channel>stable</embedded.build.channel>
+        <embedded.build.channel>beta</embedded.build.channel>
         <build.finalName>${project.artifactId}-${project.version}</build.finalName>
     </properties>
 
