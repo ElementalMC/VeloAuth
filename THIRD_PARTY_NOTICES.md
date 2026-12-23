@@ -30,11 +30,11 @@ also remains in the shaded JAR.
 ## ViaVersion Common
 
 - Project: [ViaVersion/ViaVersion](https://github.com/ViaVersion/ViaVersion)
-- Artifact: `com.viaversion:viaversion-common:5.12.3`
-- Download URL: `https://repo.viaversion.com/com/viaversion/viaversion-common/5.12.3/viaversion-common-5.12.3.jar`
-- SHA-256: `baae1443e63fb34b8b64ecd3c74277d5fda8ffd98562c16045237c63b6bdc3ef`
+- Artifact: `com.viaversion:viaversion-common:5.13.2`
+- Download URL: `https://repo.viaversion.com/com/viaversion/viaversion-common/5.13.2/viaversion-common-5.13.2.jar`
+- SHA-256: `b2ae4da5c68a733aa2555f0a2989bdc13614ad3efc0c1dd50a19899708dd14fc`
 - License: [GNU GPL version 3](https://github.com/ViaVersion/ViaVersion/blob/master/LICENSE)
-- Corresponding source: [ViaVersion 5.12.3 tag](https://github.com/ViaVersion/ViaVersion/tree/5.12.3)
+- Corresponding source: [ViaVersion 5.13.2 tag](https://github.com/ViaVersion/ViaVersion/tree/5.13.2)
 - Use in VeloAuth: not included in the VeloAuth JAR. This exact release is the build-pinned fallback.
   Embedded mode may additionally stage only an exact candidate whose URL and SHA-256 are already
   embedded in the installed release. It never follows mutable metadata. External mode does not

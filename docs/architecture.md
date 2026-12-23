@@ -39,7 +39,7 @@ new ViaVersion mapping, not an MCProtocolLib update.
 
 In embedded mode, startup may use a previously activated reviewed runtime only when its complete
 version, HTTPS URL and SHA-256 still exactly match an immutable descriptor compiled into the
-installed VeloAuth release; the release's checksum-pinned ViaVersion `5.12.3` remains the final
+installed VeloAuth release; the release's checksum-pinned ViaVersion `5.13.2` remains the final
 fallback. `reviewed-runtime-updates: false` is the default and performs no remote update check. When
 an operator explicitly enables that restart-only setting, VeloAuth may stage only the exact
 candidate descriptor embedded by the VeloAuth maintainers in the installed release. It does not

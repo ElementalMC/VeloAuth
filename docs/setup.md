@@ -29,7 +29,7 @@ If you only run a single backend server (Paper/Spigot/Folia) without a proxy, yo
 1. Back up `config.yml` and `lang/` and keep the previous VeloAuth JAR. Update Velocity itself
    to 4.3.1 or newer for the patched proxy libraries and Minecraft 26.3 support.
 2. Replace the VeloAuth JAR and restart the proxy. Existing auth-server modes do not change.
-   An embedded installation without a cached ViaVersion 5.12.3 artifact needs outbound HTTPS
+   An embedded installation without a cached ViaVersion 5.13.2 artifact needs outbound HTTPS
    to `repo.viaversion.com` for its first startup. External mode still depends on the external
    limbo's own client-version support.
 3. Canary the exact JAR: register or log in with a non-default client language, verify the

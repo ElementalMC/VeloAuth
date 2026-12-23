@@ -141,7 +141,7 @@ class AuthServerProviderTest {
         provider.start();
 
         assertTrue(provider.isReady());
-        assertEquals("Minecraft 1.8-27.0 (managed ViaVersion 5.12.3)",
+        assertEquals("Minecraft 1.8-27.0 (managed ViaVersion 5.13.2)",
                 provider.compatibilityDescription());
     }
 
@@ -432,7 +432,7 @@ class AuthServerProviderTest {
 
         @Override
         public String runtimeVersion() {
-            return "5.12.3";
+            return "5.13.2";
         }
 
         @Override

@@ -57,10 +57,10 @@
           candidate may be recorded by maintainers for operator-opt-in staging; its digest is
           embedded in the VeloAuth release and is never accepted from the artifact origin.
         -->
-        <viaversion.runtime.dependency-version>5.13.3</viaversion.runtime.dependency-version>
-        <viaversion.runtime.version>5.13.3-SNAPSHOP+1180</viaversion.runtime.version>
-        <viaversion.runtime.url>https://repo.viaversion.com/com/viaversion/viaversion-common/5.12.3/viaversion-common-5.12.3.jar</viaversion.runtime.url>
-        <viaversion.runtime.sha256>baae1443e63fb34b8b64ecd3c74277d5fda8ffd98562c16045237c63b6bdc3ef</viaversion.runtime.sha256>
+        <viaversion.runtime.dependency-version>5.13.2</viaversion.runtime.dependency-version>
+        <viaversion.runtime.version>5.13.2</viaversion.runtime.version>
+        <viaversion.runtime.url>https://repo.viaversion.com/com/viaversion/viaversion-common/5.13.2/viaversion-common-5.13.2.jar</viaversion.runtime.url>
+        <viaversion.runtime.sha256>b2ae4da5c68a733aa2555f0a2989bdc13614ad3efc0c1dd50a19899708dd14fc</viaversion.runtime.sha256>
         <viaversion.reviewed.version>${viaversion.runtime.version}</viaversion.reviewed.version>
         <viaversion.reviewed.url>${viaversion.runtime.url}</viaversion.reviewed.url>
         <viaversion.reviewed.sha256>${viaversion.runtime.sha256}</viaversion.reviewed.sha256>
